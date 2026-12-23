@@ -8,7 +8,7 @@ Computer Engineering graduate with hands-on training in SAP ABAP development. I 
 - 🔭 Working on SAP ABAP development projects.
 - 🌱 Learning advanced ABAP concepts and modern SAP technologies.
 - 💻 Hands-on knowledge of ABAP, Open SQL, Data Dictionary, ALV Reports, BAPI, BDC and SmartForms.
-- 🤝 Looking for opportunities as an SAP ABAP Developer (Fresher).
+- 🤝 Looking for opportunities as an SAP ABAP Developer.
 - 👨‍💻 My projects include Stock Transfer Monitoring, Sales Order Monitoring and Tax Invoice SmartForm.
 - 💬 Ask me about SAP ABAP, Internal Tables, Open SQL, ALV, BAPI and BDC.
 - 📫 Reach me at: ganeshtare3300@gmail.com
