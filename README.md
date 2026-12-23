@@ -18,21 +18,22 @@ Computer Engineering graduate with hands-on training in SAP ABAP development. I 
 
 ### 🛠️ Languages and Tools
 
-- SAP ABAP
-- SAP ECC
-- SAP S/4HANA 2023
-- ABAP Workbench
-- SAP GUI
-- Open SQL
-- Data Dictionary
-- Internal Tables
-- ALV Reports
-- BAPI and BDC
-- SmartForms and Smart Styles
-- Function Modules
-- Git and GitHub
+![SAP ABAP](https://img.shields.io/badge/SAP_ABAP-0070C0?style=for-the-badge&logo=sap&logoColor=white)
+![SAP S/4HANA](https://img.shields.io/badge/SAP_S%2F4HANA-0FA3E8?style=for-the-badge&logo=sap&logoColor=white)
+![SAP ECC](https://img.shields.io/badge/SAP_ECC-0070C0?style=for-the-badge&logo=sap&logoColor=white)
+![Open SQL](https://img.shields.io/badge/Open_SQL-orange?style=for-the-badge)
+![Data Dictionary](https://img.shields.io/badge/Data_Dictionary-blueviolet?style=for-the-badge)
+![Internal Tables](https://img.shields.io/badge/Internal_Tables-green?style=for-the-badge)
+![ALV Reports](https://img.shields.io/badge/ALV_Reports-success?style=for-the-badge)
+![BAPI](https://img.shields.io/badge/SAP_BAPI-0070C0?style=for-the-badge&logo=sap&logoColor=white)
+![BDC](https://img.shields.io/badge/SAP_BDC-orange?style=for-the-badge&logo=sap&logoColor=white)
+![SmartForms](https://img.shields.io/badge/SmartForms-green?style=for-the-badge&logo=sap&logoColor=white)
+![Function Modules](https://img.shields.io/badge/Function_Modules-purple?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)
 
 ---
+
 
 ### 🚀 My Projects
 
