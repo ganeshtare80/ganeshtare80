@@ -6,7 +6,7 @@
 Computer Engineering graduate with hands-on training in SAP ABAP development. I have been learning SAP ABAP for the past year and completed four months of practical training in SAP ABAP on S/4HANA.
 
 - 🔭 Working on SAP ABAP development projects.
-- 🌱 Learning advanced ABAP concepts and modern SAP technologies.
+- 🌱 Learning advanced ABAP concepts and modern SAP technologies. 
 - 💻 Hands-on knowledge of ABAP, Open SQL, Data Dictionary, ALV Reports, BAPI, BDC and SmartForms.
 - 🤝 Looking for opportunities as an SAP ABAP Developer.
 - 👨‍💻 My projects include Stock Transfer Monitoring, Sales Order Monitoring and Tax Invoice SmartForm.
